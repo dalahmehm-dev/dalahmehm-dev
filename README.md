@@ -1,5 +1,4 @@
-# 👋 Mohammad Al Dalahmeh | محمد الدلاحمه
-
+# 👋 Mohammad Al Dalahmeh | محمد الدلاهمة
 ### Clinical Academic & Founder of Baseera AI Group
 **Bridging clinical intuition with cognitive AI · Driving Nursing 4.0 · Sovereignty-first medical education**
 
